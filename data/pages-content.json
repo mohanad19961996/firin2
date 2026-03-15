@@ -1,0 +1,200 @@
+{
+  "contact": {
+    "title": { "ar": "تواصل معنا", "en": "Contact Us" },
+    "subtitle": { "ar": "نسعد بتواصلكم معنا لأي استفسار أو طلب خاص. فريقنا جاهز لخدمتكم على مدار الساعة", "en": "We're happy to hear from you for any inquiry or special request. Our team is ready to serve you around the clock" },
+    "send": { "ar": "إرسال الرسالة", "en": "Send Message" },
+    "callCta": { "ar": "اتصل بنا مباشرة", "en": "Call Us Directly" },
+    "whatsappCta": { "ar": "تواصل عبر واتساب", "en": "Chat on WhatsApp" },
+    "emailCta": { "ar": "راسلنا بالبريد", "en": "Email Us" },
+    "businessHours": { "ar": "يومياً من 6 صباحاً حتى 12 منتصف الليل", "en": "Daily from 6 AM to 12 AM" },
+    "address": { "ar": "شارع الملك فهد، حي العليا، الرياض", "en": "King Fahd Road, Olaya District, Riyadh" },
+    "emergencyText": { "ar": "للطلبات المستعجلة والمناسبات، تواصلوا معنا عبر الواتساب للرد الفوري", "en": "For urgent orders and events, contact us via WhatsApp for instant response" },
+    "formLabels": {
+      "name": { "ar": "الاسم الكامل", "en": "Full Name" },
+      "phone": { "ar": "رقم الجوال", "en": "Phone Number" },
+      "email": { "ar": "البريد الإلكتروني", "en": "Email Address" },
+      "subject": { "ar": "الموضوع", "en": "Subject" },
+      "message": { "ar": "رسالتك", "en": "Your Message" },
+      "serviceType": { "ar": "نوع الطلب", "en": "Order Type" },
+      "sending": { "ar": "جاري الإرسال...", "en": "Sending..." },
+      "success": { "ar": "تم إرسال رسالتك بنجاح! سنتواصل معك قريباً", "en": "Your message has been sent successfully! We'll contact you soon" },
+      "error": { "ar": "حدث خطأ. يرجى المحاولة مرة أخرى", "en": "An error occurred. Please try again" }
+    }
+  },
+  "quote": {
+    "title": { "ar": "اطلب طلبك الخاص", "en": "Place Your Custom Order" },
+    "subtitle": { "ar": "أخبرنا بتفاصيل طلبك وسنتواصل معك خلال ساعة واحدة لتأكيد الطلب والتوصيل", "en": "Tell us about your order details and we'll contact you within one hour to confirm order and delivery" },
+    "benefits": [
+      { "ar": "توصيل مجاني للطلبات فوق 200 ريال", "en": "Free delivery on orders above 200 SAR" },
+      { "ar": "طلبات المناسبات قبل 24 ساعة", "en": "Event orders 24 hours in advance" },
+      { "ar": "خصم 15% على الطلبات الكبيرة", "en": "15% discount on bulk orders" }
+    ],
+    "stepText": { "ar": "خطوات بسيطة لطلبك", "en": "Simple Steps for Your Order" },
+    "timeEstimate": { "ar": "الرد خلال ساعة واحدة", "en": "Response within 1 hour" },
+    "requiredNote": { "ar": "الحقول المطلوبة", "en": "Required fields" },
+    "trustStrip": {
+      "title": { "ar": "لماذا تطلب من فرن الديرة؟", "en": "Why Order from Al Deera Bakery?" },
+      "text": { "ar": "أكثر من 50,000 عميل يثقون بنا", "en": "Over 50,000 customers trust us" },
+      "badges": [
+        { "ar": "مكونات طبيعية 100%", "en": "100% Natural Ingredients" },
+        { "ar": "خبز طازج يومياً", "en": "Fresh Baked Daily" },
+        { "ar": "توصيل سريع", "en": "Fast Delivery" }
+      ]
+    },
+    "formLabels": {
+      "name": { "ar": "الاسم الكامل", "en": "Full Name" },
+      "phone": { "ar": "رقم الجوال", "en": "Phone Number" },
+      "email": { "ar": "البريد الإلكتروني", "en": "Email" },
+      "projectType": { "ar": "نوع الطلب", "en": "Order Type" },
+      "serviceNeeded": { "ar": "القسم المطلوب", "en": "Section Needed" },
+      "location": { "ar": "عنوان التوصيل", "en": "Delivery Address" },
+      "budgetRange": { "ar": "الميزانية التقريبية", "en": "Approximate Budget" },
+      "preferredTime": { "ar": "وقت التوصيل المفضل", "en": "Preferred Delivery Time" },
+      "message": { "ar": "تفاصيل إضافية", "en": "Additional Details" },
+      "submit": { "ar": "إرسال الطلب", "en": "Submit Order" },
+      "submitting": { "ar": "جاري الإرسال...", "en": "Submitting..." },
+      "success": { "ar": "تم استلام طلبك بنجاح! سنتواصل معك خلال ساعة", "en": "Your order has been received! We'll contact you within an hour" }
+    },
+    "projectTypes": [
+      { "ar": "طلب شخصي", "en": "Personal Order" },
+      { "ar": "طلب مناسبة", "en": "Event Order" },
+      { "ar": "طلب شركات", "en": "Corporate Order" },
+      { "ar": "طلب بالجملة", "en": "Wholesale Order" },
+      { "ar": "كيك مناسبات", "en": "Occasion Cake" }
+    ],
+    "budgetRanges": [
+      { "ar": "أقل من 100 ريال", "en": "Less than 100 SAR" },
+      { "ar": "100 - 300 ريال", "en": "100 - 300 SAR" },
+      { "ar": "300 - 500 ريال", "en": "300 - 500 SAR" },
+      { "ar": "500 - 1000 ريال", "en": "500 - 1,000 SAR" },
+      { "ar": "أكثر من 1000 ريال", "en": "More than 1,000 SAR" }
+    ]
+  },
+  "services": {
+    "title": { "ar": "أقسامنا", "en": "Our Sections" },
+    "subtitle": { "ar": "استكشف أقسام فرن الديرة المتنوعة — من الخبز الطازج إلى الحلويات الفاخرة، كل قسم يقدم تجربة مذاق فريدة", "en": "Explore Al Deera Bakery's diverse sections — from fresh bread to premium sweets, each section offers a unique taste experience" },
+    "viewAll": { "ar": "عرض جميع الأقسام", "en": "View All Sections" },
+    "requestService": { "ar": "اطلب الآن", "en": "Order Now" }
+  },
+  "projects": {
+    "title": { "ar": "منتجاتنا المميزة", "en": "Our Featured Products" },
+    "subtitle": { "ar": "تشكيلة واسعة من المنتجات الطازجة المحضرة يومياً بعناية فائقة وجودة لا مثيل لها", "en": "A wide selection of fresh products prepared daily with exceptional care and unmatched quality" },
+    "viewAll": { "ar": "عرض جميع المنتجات", "en": "View All Products" },
+    "viewProject": { "ar": "عرض المنتج", "en": "View Product" },
+    "filter": { "ar": "تصفية", "en": "Filter" },
+    "search": { "ar": "ابحث عن منتج...", "en": "Search for a product..." },
+    "allCategories": { "ar": "جميع الأقسام", "en": "All Categories" },
+    "categories": {
+      "residential": { "ar": "خبز وصمون", "en": "Bread & Buns" },
+      "commercial": { "ar": "معجنات", "en": "Pastries" },
+      "industrial": { "ar": "حلويات عربية", "en": "Arabic Sweets" },
+      "smart": { "ar": "كيك وتورت", "en": "Cakes & Tarts" },
+      "backup": { "ar": "فطائر ومناقيش", "en": "Pies & Manakeesh" }
+    },
+    "details": {
+      "projectDetails": { "ar": "تفاصيل المنتج", "en": "Product Details" },
+      "scope": { "ar": "المكونات", "en": "Ingredients" },
+      "challenge": { "ar": "ما يميزه", "en": "What Makes It Special" },
+      "solution": { "ar": "طريقة التحضير", "en": "Preparation Method" },
+      "outcome": { "ar": "السعر والتوفر", "en": "Price & Availability" },
+      "duration": { "ar": "وقت التحضير", "en": "Preparation Time" },
+      "location": { "ar": "متوفر في", "en": "Available At" },
+      "clientType": { "ar": "مناسب لـ", "en": "Suitable For" },
+      "startDate": { "ar": "متوفر من", "en": "Available From" },
+      "endDate": { "ar": "حتى", "en": "Until" },
+      "technologies": { "ar": "المكونات الرئيسية", "en": "Key Ingredients" },
+      "gallery": { "ar": "معرض الصور", "en": "Photo Gallery" },
+      "requestSimilar": { "ar": "اطلب هذا المنتج", "en": "Order This Product" },
+      "relatedProjects": { "ar": "منتجات مشابهة", "en": "Similar Products" },
+      "noProjects": { "ar": "لا توجد منتجات حالياً", "en": "No products available" }
+    }
+  },
+  "articles": {
+    "title": { "ar": "مدونة الفرن", "en": "Bakery Blog" },
+    "subtitle": { "ar": "وصفات، نصائح خبز، وأسرار المطبخ من خبراء فرن الديرة", "en": "Recipes, baking tips, and kitchen secrets from Al Deera Bakery's experts" },
+    "viewAll": { "ar": "عرض جميع المقالات", "en": "View All Articles" },
+    "readMore": { "ar": "اقرأ المزيد", "en": "Read More" },
+    "readingTime": { "ar": "وقت القراءة", "en": "Reading Time" },
+    "min": { "ar": "دقيقة", "en": "min" },
+    "allCategories": { "ar": "جميع التصنيفات", "en": "All Categories" },
+    "relatedArticles": { "ar": "مقالات ذات صلة", "en": "Related Articles" },
+    "tableOfContents": { "ar": "محتويات المقال", "en": "Table of Contents" },
+    "publishedOn": { "ar": "نُشر في", "en": "Published on" },
+    "by": { "ar": "بقلم", "en": "By" },
+    "noArticles": { "ar": "لا توجد مقالات حالياً", "en": "No articles available" }
+  },
+  "homepage": {
+    "whyUs": {
+      "title": { "ar": "لماذا فرن الديرة؟", "en": "Why Al Deera Bakery?" },
+      "subtitle": { "ar": "نتميز عن غيرنا بجودة لا تُضاهى وخدمة ترضي أذواقكم", "en": "We stand out with unmatched quality and service that satisfies your taste" },
+      "items": [
+        {
+          "icon": "Wheat",
+          "title": { "ar": "مكونات طبيعية 100%", "en": "100% Natural Ingredients" },
+          "description": { "ar": "نستخدم أجود أنواع الدقيق والزبدة الطبيعية والبيض البلدي. لا مواد حافظة، لا ألوان صناعية — فقط الطبيعة في أنقى صورها", "en": "We use the finest flour, natural butter, and farm-fresh eggs. No preservatives, no artificial colors — just nature at its purest" }
+        },
+        {
+          "icon": "Clock",
+          "title": { "ar": "طازج يومياً", "en": "Fresh Daily" },
+          "description": { "ar": "نبدأ الخبز من الساعة 4 فجراً لنضمن أن كل رغيف ومعجنات تصل طازجة إلى يديك. ما نبيعه اليوم، نخبزه اليوم", "en": "We start baking at 4 AM to ensure every loaf and pastry reaches you fresh. What we sell today, we bake today" }
+        },
+        {
+          "icon": "Award",
+          "title": { "ar": "خبرة 39 عاماً", "en": "39 Years of Expertise" },
+          "description": { "ar": "منذ 1985 ونحن نصنع الذكريات مع كل قطعة خبز. وصفاتنا توارثناها جيلاً بعد جيل وطوّرناها بأحدث التقنيات", "en": "Since 1985, we've been creating memories with every piece of bread. Our recipes are passed down through generations and enhanced with modern techniques" }
+        },
+        {
+          "icon": "Truck",
+          "title": { "ar": "توصيل سريع", "en": "Fast Delivery" },
+          "description": { "ar": "نوصل لك أينما كنت في الرياض خلال 45 دقيقة. طلبك يوصلك ساخن وطازج كأنك أخذته من الفرن مباشرة", "en": "We deliver anywhere in Riyadh within 45 minutes. Your order arrives hot and fresh as if you picked it up from the oven yourself" }
+        },
+        {
+          "icon": "Heart",
+          "title": { "ar": "صنع بحب", "en": "Made with Love" },
+          "description": { "ar": "كل منتج يمر بأيدي خبازين محترفين يعشقون مهنتهم. نضع قلوبنا في كل عجينة ونهتم بأدق التفاصيل", "en": "Every product passes through the hands of professional bakers who love their craft. We put our hearts into every dough and care about the finest details" }
+        },
+        {
+          "icon": "Shield",
+          "title": { "ar": "جودة معتمدة", "en": "Certified Quality" },
+          "description": { "ar": "حاصلون على شهادة الجودة من هيئة الغذاء والدواء. معاييرنا تفوق المعايير المطلوبة لضمان سلامة غذائك", "en": "Certified by the Food & Drug Authority. Our standards exceed requirements to ensure your food safety" }
+        }
+      ]
+    },
+    "process": {
+      "title": { "ar": "كيف نحضّر طلبك؟", "en": "How We Prepare Your Order?" },
+      "subtitle": { "ar": "من الفرن إلى بابك — رحلة طلبك معنا", "en": "From our oven to your door — your order's journey with us" },
+      "steps": [
+        {
+          "title": { "ar": "اختر منتجاتك", "en": "Choose Your Products" },
+          "description": { "ar": "تصفح قائمتنا الغنية واختر ما يناسب ذوقك من الخبز والمعجنات والحلويات", "en": "Browse our rich menu and choose what suits your taste from bread, pastries, and sweets" }
+        },
+        {
+          "title": { "ar": "أرسل طلبك", "en": "Submit Your Order" },
+          "description": { "ar": "أرسل طلبك عبر الموقع أو الواتساب وسنؤكد التفاصيل معك خلال دقائق", "en": "Submit your order via our website or WhatsApp and we'll confirm details within minutes" }
+        },
+        {
+          "title": { "ar": "نحضّر بعناية", "en": "We Prepare with Care" },
+          "description": { "ar": "خبازونا يبدأون فوراً بتحضير طلبك من أجود المكونات الطازجة بوصفاتنا الأصيلة", "en": "Our bakers immediately begin preparing your order with the finest fresh ingredients using our authentic recipes" }
+        },
+        {
+          "title": { "ar": "التوصيل الطازج", "en": "Fresh Delivery" },
+          "description": { "ar": "نوصل طلبك ساخناً وطازجاً إلى باب منزلك في عبوات خاصة تحافظ على الجودة", "en": "We deliver your order hot and fresh to your doorstep in special packaging that maintains quality" }
+        }
+      ]
+    },
+    "testimonials": {
+      "title": { "ar": "ماذا يقول عملاؤنا؟", "en": "What Our Customers Say?" },
+      "subtitle": { "ar": "آلاف العملاء يثقون بنا — اكتشف لماذا", "en": "Thousands of customers trust us — discover why" }
+    },
+    "faq": {
+      "title": { "ar": "الأسئلة الشائعة", "en": "Frequently Asked Questions" },
+      "subtitle": { "ar": "إجابات لأكثر الأسئلة شيوعاً عن فرن الديرة ومنتجاتنا", "en": "Answers to the most common questions about Al Deera Bakery and our products" }
+    },
+    "cta": {
+      "title": { "ar": "جاهز تجرب أطيب خبز في الرياض؟", "en": "Ready to Try the Best Bread in Riyadh?" },
+      "text": { "ar": "اطلب الآن واستمتع بمذاق الخبز الطازج والمعجنات الشهية. توصيل سريع لجميع أحياء الرياض!", "en": "Order now and enjoy the taste of fresh bread and delicious pastries. Fast delivery to all Riyadh neighborhoods!" },
+      "primaryBtn": { "ar": "اطلب الآن", "en": "Order Now" },
+      "secondaryBtn": { "ar": "تصفح المنتجات", "en": "Browse Products" }
+    }
+  }
+}

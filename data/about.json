@@ -1,0 +1,57 @@
+{
+  "heroEyebrow": { "ar": "قصتنا", "en": "Our Story" },
+  "heroHeadline": { "ar": "فرن الديرة — 39 عاماً من الشغف والأصالة", "en": "Al Deera Bakery — 39 Years of Passion & Authenticity" },
+  "heroSubheadline": { "ar": "منذ عام 1985 ونحن نخبز بحب لنقدم لكم أجود أنواع الخبز والمعجنات والحلويات. رحلة بدأت بفرن صغير في حي الديرة وأصبحت اليوم واحدة من أعرق علامات المخابز في المملكة", "en": "Since 1985, we've been baking with love to bring you the finest bread, pastries, and sweets. A journey that started with a small oven in Al Deera neighborhood and has become one of the most prestigious bakery brands in the Kingdom" },
+  "heroCta1": { "ar": "تعرف على منتجاتنا", "en": "Explore Our Products" },
+  "heroCta2": { "ar": "تواصل معنا", "en": "Contact Us" },
+  "heroTrust": { "ar": ["منذ 1985", "12 فرع", "50,000+ عميل"], "en": ["Since 1985", "12 Branches", "50,000+ Customers"] },
+  "heroImage": "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80",
+  "heroFloatingStatValue": { "ar": "39+", "en": "39+" },
+  "heroFloatingStatLabel": { "ar": "سنة من العطاء", "en": "Years of Giving" },
+  "whoWeAre": { "ar": "من نحن", "en": "Who We Are" },
+  "whoWeAreText": { "ar": "فرن الديرة مخبز سعودي عريق تأسس عام 1985 على يد الحاج أبو محمد، الذي بدأ حلمه بفرن صغير في حي الديرة بالرياض. بفضل التزامه بالجودة والمكونات الطبيعية والوصفات الأصيلة، نما المشروع ليصبح واحداً من أشهر المخابز في المملكة العربية السعودية. اليوم، مع 12 فرعاً و150+ منتجاً يومياً، نواصل إرث المؤسس في تقديم خبز طازج ومعجنات شهية وحلويات لا تُنسى.", "en": "Al Deera Bakery is a prestigious Saudi bakery established in 1985 by Haj Abu Mohammed, who started his dream with a small oven in Al Deera neighborhood in Riyadh. Thanks to his commitment to quality, natural ingredients, and authentic recipes, the business grew to become one of the most famous bakeries in Saudi Arabia. Today, with 12 branches and 150+ daily products, we continue the founder's legacy of delivering fresh bread, delicious pastries, and unforgettable sweets." },
+  "mission": { "ar": "مهمتنا", "en": "Our Mission" },
+  "missionText": { "ar": "أن نكون الخيار الأول لكل عائلة سعودية عندما يتعلق الأمر بالخبز الطازج والمعجنات والحلويات. نسعى لتقديم منتجات بأعلى معايير الجودة والسلامة الغذائية، مع الحفاظ على الوصفات التقليدية الأصيلة ومواكبة أحدث الاتجاهات العالمية في فن الخبز.", "en": "To be the first choice for every Saudi family when it comes to fresh bread, pastries, and sweets. We strive to deliver products with the highest quality and food safety standards, while preserving authentic traditional recipes and keeping up with the latest global trends in the art of baking." },
+  "vision": { "ar": "رؤيتنا", "en": "Our Vision" },
+  "visionText": { "ar": "أن نصبح العلامة التجارية الرائدة في قطاع المخابز على مستوى المملكة العربية السعودية والخليج العربي، وأن نساهم في نشر ثقافة الخبز الصحي والطبيعي مع توفير تجربة عملاء استثنائية في كل فرع.", "en": "To become the leading bakery brand in Saudi Arabia and the Arabian Gulf, and to contribute to spreading the culture of healthy and natural bread while providing an exceptional customer experience at every branch." },
+  "values": { "ar": "قيمنا", "en": "Our Values" },
+  "valuesItems": [
+    { "icon": "Heart", "title": { "ar": "الشغف", "en": "Passion" }, "text": { "ar": "نعشق ما نفعل ونضع قلوبنا في كل منتج", "en": "We love what we do and put our hearts into every product" } },
+    { "icon": "Shield", "title": { "ar": "الجودة", "en": "Quality" }, "text": { "ar": "لا نساوم أبداً على جودة المكونات والمنتج النهائي", "en": "We never compromise on ingredient quality and the final product" } },
+    { "icon": "Users", "title": { "ar": "العائلة", "en": "Family" }, "text": { "ar": "نعامل كل عميل كفرد من عائلتنا ونقدم له الأفضل", "en": "We treat every customer as a family member and give them the best" } },
+    { "icon": "Leaf", "title": { "ar": "الطبيعة", "en": "Nature" }, "text": { "ar": "مكونات طبيعية 100% — نحترم صحتكم ونرفض المواد الصناعية", "en": "100% natural ingredients — we respect your health and reject artificial additives" } }
+  ],
+  "whyChooseTitle": { "ar": "لماذا يختارنا عملاؤنا؟", "en": "Why Do Customers Choose Us?" },
+  "whyChooseItems": [
+    { "icon": "Award", "title": { "ar": "39 عاماً من الثقة", "en": "39 Years of Trust" }, "text": { "ar": "خبرة أجيال في صناعة أفضل المخبوزات", "en": "Generations of expertise in making the finest baked goods" } },
+    { "icon": "Wheat", "title": { "ar": "مكونات طبيعية", "en": "Natural Ingredients" }, "text": { "ar": "بدون مواد حافظة أو ألوان صناعية", "en": "No preservatives or artificial colors" } },
+    { "icon": "Clock", "title": { "ar": "طازج كل يوم", "en": "Fresh Every Day" }, "text": { "ar": "نخبز يومياً ولا نبيع منتجات اليوم السابق", "en": "We bake daily and don't sell previous day's products" } },
+    { "icon": "Truck", "title": { "ar": "توصيل سريع", "en": "Fast Delivery" }, "text": { "ar": "توصيل لجميع أحياء الرياض خلال 45 دقيقة", "en": "Delivery to all Riyadh areas within 45 minutes" } }
+  ],
+  "statsTitle": { "ar": "فرن الديرة بالأرقام", "en": "Al Deera Bakery in Numbers" },
+  "stats": [
+    { "value": "39+", "label": { "ar": "سنة خبرة", "en": "Years Experience" } },
+    { "value": "12", "label": { "ar": "فرع في الرياض", "en": "Branches in Riyadh" } },
+    { "value": "150+", "label": { "ar": "منتج يومي", "en": "Daily Products" } },
+    { "value": "50K+", "label": { "ar": "عميل سعيد", "en": "Happy Customers" } },
+    { "value": "200+", "label": { "ar": "موظف", "en": "Employees" } }
+  ],
+  "sectorsTitle": { "ar": "نخدم الجميع", "en": "We Serve Everyone" },
+  "sectors": [
+    { "icon": "Home", "title": { "ar": "العائلات", "en": "Families" }, "text": { "ar": "خبز يومي، حلويات المناسبات، وكيك أعياد الميلاد", "en": "Daily bread, occasion sweets, and birthday cakes" } },
+    { "icon": "Building2", "title": { "ar": "الشركات", "en": "Corporations" }, "text": { "ar": "بوفيهات اجتماعات، تموين فعاليات، وسلال هدايا", "en": "Meeting buffets, event catering, and gift baskets" } },
+    { "icon": "UtensilsCrossed", "title": { "ar": "المطاعم والكافيهات", "en": "Restaurants & Cafes" }, "text": { "ar": "توريد خبز ومعجنات بالجملة بجودة ثابتة", "en": "Wholesale bread and pastry supply with consistent quality" } },
+    { "icon": "PartyPopper", "title": { "ar": "المناسبات", "en": "Events" }, "text": { "ar": "حفلات زفاف، خطوبة، تخرج، وتجمعات عائلية", "en": "Weddings, engagements, graduations, and family gatherings" } }
+  ],
+  "processTitle": { "ar": "رحلة منتجاتنا — من المزرعة إلى الفرن", "en": "Our Products' Journey — From Farm to Oven" },
+  "processSteps": [
+    { "title": { "ar": "اختيار المكونات", "en": "Ingredient Selection" }, "text": { "ar": "نختار أجود المكونات من مصادر موثوقة — دقيق فاخر، زبدة طبيعية، بيض بلدي طازج", "en": "We select the finest ingredients from trusted sources — premium flour, natural butter, fresh farm eggs" } },
+    { "title": { "ar": "التحضير الفني", "en": "Expert Preparation" }, "text": { "ar": "خبازون محترفون بخبرة سنوات يحضرون العجائن والحشوات بوصفات أصيلة", "en": "Professional bakers with years of experience prepare doughs and fillings with authentic recipes" } },
+    { "title": { "ar": "الخبز بالفرن الحجري", "en": "Stone Oven Baking" }, "text": { "ar": "أفران حجرية تقليدية تمنح منتجاتنا نكهة ومذاق فريد لا يُضاهى", "en": "Traditional stone ovens give our products a unique and unmatched flavor" } },
+    { "title": { "ar": "فحص الجودة", "en": "Quality Check" }, "text": { "ar": "كل منتج يمر بفحص جودة صارم قبل أن يصل إلى يديك", "en": "Every product undergoes strict quality checks before reaching your hands" } }
+  ],
+  "ctaTitle": { "ar": "مستعد لتجربة الفرق؟", "en": "Ready to Taste the Difference?" },
+  "ctaText": { "ar": "زر أقرب فرع أو اطلب أونلاين واستمتع بأطيب المخبوزات الطازجة في الرياض", "en": "Visit the nearest branch or order online and enjoy the tastiest fresh baked goods in Riyadh" },
+  "ctaBtn1": { "ar": "اطلب الآن", "en": "Order Now" },
+  "ctaBtn2": { "ar": "تواصل معنا", "en": "Contact Us" }
+}

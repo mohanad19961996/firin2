@@ -1,0 +1,17 @@
+{
+  "businessName": { "ar": "فرن الديرة", "en": "Al Deera Bakery" },
+  "tagline": { "ar": "خبز طازج، طعم أصيل", "en": "Fresh Bread, Authentic Taste" },
+  "phone": "+966501234567",
+  "whatsapp": "+966501234567",
+  "email": "info@aldeera-bakery.com",
+  "address": { "ar": "شارع الملك فهد، حي العليا، الرياض، المملكة العربية السعودية", "en": "King Fahd Road, Olaya District, Riyadh, Saudi Arabia" },
+  "workingHours": { "ar": "يومياً من 6 صباحاً حتى 12 منتصف الليل", "en": "Daily from 6 AM to 12 AM" },
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.674936417484!2d46.6752957!3d24.7135517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDQyJzQ4LjgiTiA0NsKwNDAnMzEuMSJF!5e0!3m2!1sar!2ssa!4v1700000000000",
+  "socialLinks": {
+    "facebook": "https://facebook.com/aldeerabakery",
+    "twitter": "https://twitter.com/aldeerabakery",
+    "instagram": "https://instagram.com/aldeerabakery",
+    "linkedin": "",
+    "youtube": "https://youtube.com/@aldeerabakery"
+  }
+}

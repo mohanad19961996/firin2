@@ -1,0 +1,53 @@
+{
+  "logo": {
+    "textLine1": { "ar": "فرن", "en": "Al Deera" },
+    "textLine2": { "ar": "الديرة", "en": "Bakery" },
+    "accentFirstWord": true,
+    "showIcon": true
+  },
+  "links": [
+    { "id": "nav-home", "label": { "ar": "الرئيسية", "en": "Home" }, "href": "/", "visible": true, "sortOrder": 1 },
+    { "id": "nav-about", "label": { "ar": "من نحن", "en": "About" }, "href": "/about", "visible": true, "sortOrder": 2 },
+    { "id": "nav-services", "label": { "ar": "أقسامنا", "en": "Our Sections" }, "href": "/services", "visible": true, "sortOrder": 3 },
+    { "id": "nav-projects", "label": { "ar": "منتجاتنا", "en": "Products" }, "href": "/projects", "visible": true, "sortOrder": 4 },
+    { "id": "nav-blog", "label": { "ar": "المدونة", "en": "Blog" }, "href": "/blog", "visible": true, "sortOrder": 5 },
+    { "id": "nav-contact", "label": { "ar": "تواصل معنا", "en": "Contact" }, "href": "/contact", "visible": true, "sortOrder": 6 }
+  ],
+  "cta": {
+    "visible": true,
+    "label": { "ar": "اطلب الآن", "en": "Order Now" },
+    "href": "/quote",
+    "icon": "ShoppingBag",
+    "style": "gradient"
+  },
+  "theme": {
+    "showThemeToggle": true,
+    "showAccentPicker": true,
+    "defaultMode": "light",
+    "defaultAccent": "amber",
+    "availableAccents": ["royal-purple", "electric-blue", "emerald-energy", "sunset-copper", "desert-sand", "crimson-spark", "bakery-gold", "monochrome"]
+  },
+  "contact": {
+    "phone": "+966501234567",
+    "whatsapp": "+966501234567",
+    "showPhoneButton": true,
+    "showWhatsappButton": true
+  },
+  "mobile": {
+    "showCta": true,
+    "showContactButtons": true,
+    "showThemeControls": true,
+    "showAccentSwatches": true,
+    "showLanguageSwitcher": true
+  },
+  "style": {
+    "height": "72px",
+    "backdropBlur": true,
+    "scrollProgressBar": true,
+    "showDashboardLink": true,
+    "showLanguageSwitcher": true,
+    "hoverEffect": "background",
+    "activeIndicator": "underline",
+    "borderBottom": true
+  }
+}

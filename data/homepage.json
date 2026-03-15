@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": { "ar": "خبز طازج يومياً من قلب الفرن إلى مائدتك", "en": "Fresh Bread Daily, From Our Oven to Your Table" },
+    "subtitle": { "ar": "نقدم لكم أجود أنواع الخبز والمعجنات والحلويات العربية والعالمية، محضّرة بأيدي خبراء الخبز بمكونات طبيعية 100% وبوصفات أصيلة توارثناها عبر الأجيال", "en": "We offer the finest bread, pastries, and Arabic & international sweets, handcrafted by expert bakers with 100% natural ingredients and authentic recipes passed down through generations" },
+    "primaryCta": { "ar": "اطلب الآن", "en": "Order Now" },
+    "secondaryCta": { "ar": "تصفح المنتجات", "en": "Browse Products" },
+    "badgeText": { "ar": "منذ 1985 — أكثر من 39 عاماً من الثقة", "en": "Since 1985 — Over 39 Years of Trust" },
+    "backgroundImage": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1920&q=80"
+  },
+  "trustStats": [
+    { "id": "stat-1", "label": { "ar": "سنوات الخبرة", "en": "Years of Experience" }, "value": "39+", "icon": "Award", "sortOrder": 1 },
+    { "id": "stat-2", "label": { "ar": "منتج يومي", "en": "Daily Products" }, "value": "150+", "icon": "ChefHat", "sortOrder": 2 },
+    { "id": "stat-3", "label": { "ar": "عميل سعيد", "en": "Happy Customers" }, "value": "50K+", "icon": "Users", "sortOrder": 3 },
+    { "id": "stat-4", "label": { "ar": "فرع حول المملكة", "en": "Branches Across KSA" }, "value": "12", "icon": "MapPin", "sortOrder": 4 }
+  ],
+  "sections": [
+    { "id": "sec-hero", "type": "hero", "visible": true, "sortOrder": 1 },
+    { "id": "sec-trust", "type": "trustStats", "visible": true, "sortOrder": 2 },
+    { "id": "sec-services", "type": "services", "visible": true, "sortOrder": 3 },
+    { "id": "sec-whyus", "type": "whyUs", "visible": true, "sortOrder": 4 },
+    { "id": "sec-projects", "type": "featuredProjects", "visible": true, "sortOrder": 5 },
+    { "id": "sec-offer", "type": "offer", "visible": true, "sortOrder": 6 },
+    { "id": "sec-testimonials", "type": "testimonials", "visible": true, "sortOrder": 7 },
+    { "id": "sec-process", "type": "process", "visible": true, "sortOrder": 8 },
+    { "id": "sec-articles", "type": "featuredArticles", "visible": true, "sortOrder": 9 },
+    { "id": "sec-faq", "type": "faq", "visible": true, "sortOrder": 10 },
+    { "id": "sec-cta", "type": "cta", "visible": true, "sortOrder": 11 }
+  ]
+}

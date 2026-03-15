@@ -1,0 +1,122 @@
+[
+  {
+    "id": "srv-bread",
+    "slug": "fresh-bread",
+    "title": { "ar": "الخبز الطازج", "en": "Fresh Bread" },
+    "description": { "ar": "تشكيلة واسعة من أجود أنواع الخبز الطازج المخبوز يومياً — خبز عربي، صمون، خبز تميس، توست، وأنواع عالمية متنوعة. كل رغيف يُخبز بعناية فائقة من دقيق فاخر ومكونات طبيعية.", "en": "A wide selection of the finest fresh bread baked daily — Arabic bread, buns, tamees, toast, and various international types. Every loaf is baked with exceptional care from premium flour and natural ingredients." },
+    "icon": "Wheat",
+    "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=800&q=80",
+    "features": [
+      { "ar": "خبز عربي طازج على مدار اليوم", "en": "Fresh Arabic bread throughout the day" },
+      { "ar": "خبز تميس يمني أصلي", "en": "Authentic Yemeni Tamees bread" },
+      { "ar": "صمون وبريوش فاخر", "en": "Premium buns and brioche" },
+      { "ar": "خبز صحي بالحبوب الكاملة", "en": "Healthy whole grain bread" },
+      { "ar": "توست طازج بنكهات متعددة", "en": "Fresh toast in multiple flavors" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "srv-pastries",
+    "slug": "pastries-and-savory",
+    "title": { "ar": "المعجنات والفطائر", "en": "Pastries & Savory Pies" },
+    "description": { "ar": "معجنات طازجة محشوة بأشهى الحشوات — جبن، لحم، دجاج، زعتر، سبانخ وأكثر. فطائر مقرمشة من الخارج وطرية من الداخل، مثالية للفطور والعشاء والسحور.", "en": "Fresh pastries stuffed with the most delicious fillings — cheese, meat, chicken, thyme, spinach and more. Crispy on the outside and soft on the inside, perfect for breakfast, dinner, and suhoor." },
+    "icon": "Cookie",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=800&q=80",
+    "features": [
+      { "ar": "فطائر الجبن بأنواعها", "en": "Various cheese pies" },
+      { "ar": "سمبوسة لحم ودجاج", "en": "Meat and chicken samosa" },
+      { "ar": "مناقيش زعتر وجبن", "en": "Thyme and cheese manakeesh" },
+      { "ar": "كرواسون محشو", "en": "Stuffed croissants" },
+      { "ar": "بيتزا طازجة بعجينة منزلية", "en": "Fresh pizza with homemade dough" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 2,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "srv-arabic-sweets",
+    "slug": "arabic-sweets",
+    "title": { "ar": "الحلويات العربية", "en": "Arabic Sweets" },
+    "description": { "ar": "أشهى الحلويات العربية الأصيلة — بقلاوة، كنافة، بسبوسة، معمول، وغيرها الكثير. محضّرة بالسمن البلدي والمكسرات الفاخرة والقطر الطبيعي بوصفات عريقة.", "en": "The most delicious authentic Arabic sweets — baklava, kunafa, basbousa, maamoul, and much more. Prepared with ghee, premium nuts, and natural syrup using time-honored recipes." },
+    "icon": "Candy",
+    "image": "https://images.unsplash.com/photo-1579349443343-73e4fa1d3ffc?w=800&q=80",
+    "features": [
+      { "ar": "بقلاوة بالفستق الحلبي", "en": "Pistachio baklava" },
+      { "ar": "كنافة نابلسية أصلية", "en": "Authentic Nabulsi kunafa" },
+      { "ar": "بسبوسة بالقشطة", "en": "Basbousa with cream" },
+      { "ar": "معمول بالتمر والجوز", "en": "Maamoul with dates and walnuts" },
+      { "ar": "حلويات المناسبات والأعياد", "en": "Special occasion and holiday sweets" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 3,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "srv-cakes",
+    "slug": "cakes-and-tarts",
+    "title": { "ar": "الكيك والتورت", "en": "Cakes & Tarts" },
+    "description": { "ar": "كيك مناسبات فاخر بتصاميم مبتكرة — كيك أعياد ميلاد، زفاف، تخرج، وجميع المناسبات. تورتات فرنسية، تشيز كيك، ريد فلفت، وتصاميم حسب الطلب.", "en": "Premium occasion cakes with innovative designs — birthday cakes, wedding, graduation, and all occasions. French tarts, cheesecake, red velvet, and custom designs to order." },
+    "icon": "Cake",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80",
+    "features": [
+      { "ar": "كيك مناسبات بتصاميم مخصصة", "en": "Custom-designed occasion cakes" },
+      { "ar": "تشيز كيك بنكهات متنوعة", "en": "Cheesecake in various flavors" },
+      { "ar": "تورتات فرنسية فاخرة", "en": "Premium French tarts" },
+      { "ar": "كب كيك وميني كيك", "en": "Cupcakes and mini cakes" },
+      { "ar": "كيك بدون سكر (لمرضى السكري)", "en": "Sugar-free cakes (for diabetics)" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 4,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "srv-catering",
+    "slug": "catering-events",
+    "title": { "ar": "تموين المناسبات", "en": "Event Catering" },
+    "description": { "ar": "خدمة تموين متكاملة للمناسبات والحفلات — حفلات زفاف، عزائم، اجتماعات شركات، وبوفيهات مفتوحة. نوفر تشكيلة شاملة من المعجنات والحلويات والخبز مع خدمة تقديم احترافية.", "en": "Complete catering service for events and parties — weddings, banquets, corporate meetings, and open buffets. We provide a comprehensive selection of pastries, sweets, and bread with professional serving." },
+    "icon": "UtensilsCrossed",
+    "image": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=80",
+    "features": [
+      { "ar": "بوفيه مفتوح للمناسبات الكبيرة", "en": "Open buffet for large events" },
+      { "ar": "تموين اجتماعات الشركات", "en": "Corporate meeting catering" },
+      { "ar": "حفلات الزفاف والخطوبة", "en": "Wedding and engagement parties" },
+      { "ar": "تجهيز سلال الهدايا", "en": "Gift basket preparation" },
+      { "ar": "استشارة مجانية لتخطيط المناسبة", "en": "Free consultation for event planning" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 5,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "srv-western",
+    "slug": "western-desserts",
+    "title": { "ar": "الحلويات الغربية", "en": "Western Desserts" },
+    "description": { "ar": "تشكيلة راقية من الحلويات الغربية — إكلير، بروفيترول، ميل فوي، تيراميسو، كريم بروليه، وأصناف أوروبية فاخرة محضّرة بأيدي شيفات متخصصين.", "en": "An elegant selection of Western desserts — éclair, profiterole, mille-feuille, tiramisu, crème brûlée, and premium European specialties prepared by specialized chefs." },
+    "icon": "IceCreamCone",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80",
+    "features": [
+      { "ar": "إكلير وبروفيترول فرنسي", "en": "French éclair and profiterole" },
+      { "ar": "تيراميسو إيطالي أصلي", "en": "Authentic Italian tiramisu" },
+      { "ar": "ميل فوي بالكاسترد", "en": "Mille-feuille with custard" },
+      { "ar": "بان كيك وكريب بنكهات متنوعة", "en": "Pancakes and crêpes in various flavors" },
+      { "ar": "دونات وتشوروز طازجة", "en": "Fresh donuts and churros" }
+    ],
+    "visible": true,
+    "featured": true,
+    "sortOrder": 6,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]

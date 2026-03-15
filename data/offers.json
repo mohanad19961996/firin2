@@ -1,0 +1,17 @@
+[
+  {
+    "id": "offer-1",
+    "title": { "ar": "عرض رمضان المبارك — خصم 25% على جميع الحلويات!", "en": "Ramadan Special — 25% Off All Sweets!" },
+    "subtitle": { "ar": "احتفلوا بشهر الخير مع تشكيلة حلويات رمضان من فرن الديرة. بقلاوة، كنافة، قطايف، ومعمول بأسعار استثنائية. العرض ساري طوال شهر رمضان المبارك", "en": "Celebrate the holy month with Al Deera Bakery's Ramadan sweets collection. Baklava, kunafa, qatayef, and maamoul at exceptional prices. Offer valid throughout Ramadan" },
+    "badge": { "ar": "عرض رمضان", "en": "Ramadan Offer" },
+    "ctaText": { "ar": "اطلب الآن", "en": "Order Now" },
+    "ctaLink": "/quote",
+    "startDate": "2026-02-28",
+    "endDate": "2026-03-30",
+    "countdownActive": true,
+    "visible": true,
+    "theme": "gold",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]

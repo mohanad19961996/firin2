@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Edit(*)",
+      "Write(*)",
+      "Bash(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "Agent(*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\mohan\\Desktop\\erlectric\\.next",
+      "C:\\Users\\mohan\\Desktop\\erlectric\\components",
+      "c:\\Users\\mohan\\Desktop\\erlectric\\.next"
+    ]
+  }
+}

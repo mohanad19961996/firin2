@@ -1,0 +1,68 @@
+[
+  {
+    "id": "test-1",
+    "name": { "ar": "أحمد المطيري", "en": "Ahmed Al-Mutairi" },
+    "role": { "ar": "عميل منذ 15 سنة", "en": "Customer for 15 years" },
+    "text": { "ar": "فرن الديرة هو فرن العائلة بلا منازع! كل صباح أمر عليه قبل العمل وأخذ خبز طازج وفطائر جبن. الطعم ثابت من 15 سنة ولا تغيّر أبداً. أنصح الجميع بتجربتهم", "en": "Al Deera Bakery is our family's go-to bakery! Every morning I stop by before work for fresh bread and cheese pies. The taste has been consistent for 15 years. I recommend them to everyone" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "test-2",
+    "name": { "ar": "نورة الشمري", "en": "Noura Al-Shammari" },
+    "role": { "ar": "منظمة مناسبات", "en": "Event Planner" },
+    "text": { "ar": "تعاملت معهم في أكثر من 20 مناسبة — حفلات زفاف، أعياد ميلاد، واجتماعات شركات. دائماً يفاجئوني بجودة التقديم والالتزام بالمواعيد. كيكاتهم تحفة فنية!", "en": "I've worked with them on over 20 events — weddings, birthdays, and corporate meetings. They always surprise me with their presentation quality and punctuality. Their cakes are works of art!" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "test-3",
+    "name": { "ar": "خالد العتيبي", "en": "Khaled Al-Otaibi" },
+    "role": { "ar": "صاحب مطعم", "en": "Restaurant Owner" },
+    "text": { "ar": "كصاحب مطعم، الجودة والثبات هما أهم شيء عندي في المورّد. فرن الديرة يوفر لنا خبز ومعجنات بجودة استثنائية يومياً. شريك حقيقي في نجاحنا", "en": "As a restaurant owner, quality and consistency are most important to me in a supplier. Al Deera Bakery provides us exceptional quality bread and pastries daily. A true partner in our success" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "test-4",
+    "name": { "ar": "سارة القحطاني", "en": "Sarah Al-Qahtani" },
+    "role": { "ar": "أم وربة منزل", "en": "Mother & Homemaker" },
+    "text": { "ar": "بقلاوتهم وكنافتهم أفضل شيء تذوقته في حياتي! كل عيد وكل مناسبة ما أطلب إلا من فرن الديرة. حتى أطفالي يطلبون معمولهم بالاسم. شكراً لكم على المذاق الرائع", "en": "Their baklava and kunafa are the best I've ever tasted! Every holiday and occasion I only order from Al Deera Bakery. Even my kids ask for their maamoul by name. Thank you for the amazing taste" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "test-5",
+    "name": { "ar": "فهد الدوسري", "en": "Fahad Al-Dosari" },
+    "role": { "ar": "مدير شركة", "en": "Company Director" },
+    "text": { "ar": "نطلب منهم بوفيه لاجتماعاتنا الأسبوعية. الموظفين دائماً يسألون: 'هل الطلب من فرن الديرة؟' لأن الفرق واضح في الجودة. كرواسونهم لا يُقاوم!", "en": "We order their buffet for our weekly meetings. Employees always ask: 'Is it from Al Deera Bakery?' because the quality difference is clear. Their croissants are irresistible!" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "test-6",
+    "name": { "ar": "ريم الحربي", "en": "Reem Al-Harbi" },
+    "role": { "ar": "مدوّنة طعام", "en": "Food Blogger" },
+    "text": { "ar": "زرت مئات المخابز في الرياض ومن أفضل ما جربته هو فرن الديرة. المكونات الطبيعية تحس فيها من أول قضمة. التصوير عندهم سهل لأن كل شيء يطلع حلو!", "en": "I've visited hundreds of bakeries in Riyadh and Al Deera is among the best. You can taste the natural ingredients from the first bite. Photography there is easy because everything looks beautiful!" },
+    "avatar": "",
+    "rating": 5,
+    "featured": true,
+    "visible": true,
+    "sortOrder": 6
+  }
+]

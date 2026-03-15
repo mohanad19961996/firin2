@@ -1,0 +1,66 @@
+[
+  {
+    "id": "faq-1",
+    "question": { "ar": "ما هي ساعات العمل في فرن الديرة؟", "en": "What are Al Deera Bakery's working hours?" },
+    "answer": { "ar": "نعمل يومياً من الساعة 6 صباحاً حتى 12 منتصف الليل، طوال أيام الأسبوع بما فيها العطلات والأعياد. في شهر رمضان تتغير الأوقات لتناسب مواعيد الإفطار والسحور.", "en": "We operate daily from 6 AM to 12 AM, throughout the week including holidays and Eids. During Ramadan, hours are adjusted to accommodate Iftar and Suhoor times." },
+    "category": "general",
+    "visible": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "faq-2",
+    "question": { "ar": "هل تقدمون خدمة التوصيل؟", "en": "Do you offer delivery service?" },
+    "answer": { "ar": "نعم! نوصل لجميع أحياء الرياض خلال 30-45 دقيقة. التوصيل مجاني للطلبات فوق 200 ريال. للطلبات الأقل، رسوم التوصيل 15 ريال فقط. يمكنك الطلب عبر الموقع أو الواتساب.", "en": "Yes! We deliver to all Riyadh neighborhoods within 30-45 minutes. Free delivery on orders above 200 SAR. For smaller orders, delivery fee is only 15 SAR. You can order via the website or WhatsApp." },
+    "category": "delivery",
+    "visible": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "faq-3",
+    "question": { "ar": "هل يمكن طلب كيك مناسبات بتصميم خاص؟", "en": "Can I order a custom-designed occasion cake?" },
+    "answer": { "ar": "بالتأكيد! نصمم كيك مخصص لجميع المناسبات — أعياد ميلاد، زفاف، تخرج، وأي مناسبة تخطر ببالك. أرسل لنا فكرتك أو صورة وسنحولها إلى حقيقة. الطلب يكون قبل 48 ساعة على الأقل.", "en": "Absolutely! We design custom cakes for all occasions — birthdays, weddings, graduations, and any event you can think of. Send us your idea or a photo and we'll make it reality. Orders should be placed at least 48 hours in advance." },
+    "category": "products",
+    "visible": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "faq-4",
+    "question": { "ar": "هل تستخدمون مواد حافظة في منتجاتكم؟", "en": "Do you use preservatives in your products?" },
+    "answer": { "ar": "لا، أبداً! جميع منتجاتنا طبيعية 100% بدون أي مواد حافظة أو ألوان صناعية أو نكهات مصنّعة. نستخدم مكونات طازجة وطبيعية فقط. لهذا السبب نخبز يومياً ولا نبيع منتجات اليوم السابق.", "en": "No, never! All our products are 100% natural without any preservatives, artificial colors, or manufactured flavors. We use only fresh, natural ingredients. That's why we bake daily and don't sell previous day's products." },
+    "category": "quality",
+    "visible": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "faq-5",
+    "question": { "ar": "هل لديكم خيارات لمرضى السكري أو حساسية الجلوتين؟", "en": "Do you have options for diabetics or gluten sensitivity?" },
+    "answer": { "ar": "نعم، نوفر تشكيلة من المنتجات الصحية: خبز بدون جلوتين (من دقيق الأرز واللوز)، كيك بدون سكر (بديل سكر طبيعي)، وخبز حبوب كاملة قليل السكر. اسأل فريقنا عن الخيارات المتاحة.", "en": "Yes, we offer a selection of healthy products: gluten-free bread (rice and almond flour), sugar-free cake (natural sugar substitute), and low-sugar whole grain bread. Ask our team about available options." },
+    "category": "products",
+    "visible": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "faq-6",
+    "question": { "ar": "كيف أطلب تموين لمناسبة كبيرة؟", "en": "How do I order catering for a large event?" },
+    "answer": { "ar": "تواصل معنا قبل المناسبة بأسبوع على الأقل عبر الهاتف أو الواتساب. سنرتب معك استشارة مجانية لتحديد القائمة والكميات والميزانية. نوفر تموين كامل للحفلات من 20 إلى 500+ شخص مع خدمة تقديم احترافية.", "en": "Contact us at least a week before the event via phone or WhatsApp. We'll arrange a free consultation to determine the menu, quantities, and budget. We provide full catering for parties from 20 to 500+ people with professional serving." },
+    "category": "services",
+    "visible": true,
+    "sortOrder": 6
+  },
+  {
+    "id": "faq-7",
+    "question": { "ar": "ما طرق الدفع المتاحة؟", "en": "What payment methods are available?" },
+    "answer": { "ar": "نقبل جميع طرق الدفع: نقداً، مدى، فيزا، ماستركارد، أبل باي، وتحويل بنكي للطلبات الكبيرة. الدفع عند الاستلام متاح أيضاً لطلبات التوصيل.", "en": "We accept all payment methods: cash, Mada, Visa, Mastercard, Apple Pay, and bank transfer for large orders. Cash on delivery is also available for delivery orders." },
+    "category": "payment",
+    "visible": true,
+    "sortOrder": 7
+  },
+  {
+    "id": "faq-8",
+    "question": { "ar": "كم عدد فروعكم وأين تقع؟", "en": "How many branches do you have and where are they?" },
+    "answer": { "ar": "لدينا 12 فرعاً في الرياض موزعة على أهم الأحياء: العليا، السليمانية، النخيل، الملقا، حطين، الياسمين، الربوة، العزيزية، النسيم، الشفا، الدرعية، والمونسية. يمكنك زيارة أقرب فرع إليك!", "en": "We have 12 branches across Riyadh in key neighborhoods: Olaya, Sulaimaniya, Al Nakheel, Al Malqa, Hittin, Al Yasmin, Al Rabwa, Al Aziziyah, Al Naseem, Al Shifa, Diriyah, and Al Munsiyah. Visit the nearest branch!" },
+    "category": "general",
+    "visible": true,
+    "sortOrder": 8
+  }
+]

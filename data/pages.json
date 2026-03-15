@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "id": "home",
+      "label": { "ar": "الرئيسية", "en": "Home" },
+      "slug": "",
+      "visible": true,
+      "sections": [
+        { "id": "hero", "label": "Hero", "visible": true, "sortOrder": 0 },
+        { "id": "trustStats", "label": "Trust Stats", "visible": true, "sortOrder": 1 },
+        { "id": "services", "label": "Our Sections", "visible": true, "sortOrder": 2 },
+        { "id": "whyChooseUs", "label": "Why Choose Us", "visible": true, "sortOrder": 3 },
+        { "id": "featuredProjects", "label": "Featured Products", "visible": true, "sortOrder": 4 },
+        { "id": "offer", "label": "Special Offer", "visible": true, "sortOrder": 5 },
+        { "id": "testimonials", "label": "Testimonials", "visible": true, "sortOrder": 6 },
+        { "id": "process", "label": "Our Process", "visible": true, "sortOrder": 7 },
+        { "id": "featuredArticles", "label": "Blog", "visible": true, "sortOrder": 8 },
+        { "id": "faq", "label": "FAQ", "visible": true, "sortOrder": 9 },
+        { "id": "cta", "label": "CTA", "visible": true, "sortOrder": 10 }
+      ]
+    },
+    {
+      "id": "about",
+      "label": { "ar": "من نحن", "en": "About" },
+      "slug": "about",
+      "visible": true,
+      "sections": [
+        { "id": "hero", "label": "Hero", "visible": true, "sortOrder": 0 },
+        { "id": "companyOverview", "label": "Company Overview", "visible": true, "sortOrder": 1 },
+        { "id": "missionVision", "label": "Mission & Vision", "visible": true, "sortOrder": 2 },
+        { "id": "coreValues", "label": "Core Values", "visible": true, "sortOrder": 3 },
+        { "id": "whyChooseUs", "label": "Why Choose Us", "visible": true, "sortOrder": 4 },
+        { "id": "trustMetrics", "label": "Trust Metrics", "visible": true, "sortOrder": 5 },
+        { "id": "sectors", "label": "Who We Serve", "visible": true, "sortOrder": 6 },
+        { "id": "workProcess", "label": "Our Process", "visible": true, "sortOrder": 7 },
+        { "id": "finalCta", "label": "Final CTA", "visible": true, "sortOrder": 8 }
+      ]
+    },
+    {
+      "id": "services",
+      "label": { "ar": "أقسامنا", "en": "Our Sections" },
+      "slug": "services",
+      "visible": true,
+      "sections": [
+        { "id": "header", "label": "Page Header", "visible": true, "sortOrder": 0 },
+        { "id": "servicesGrid", "label": "Sections Grid", "visible": true, "sortOrder": 1 },
+        { "id": "cta", "label": "CTA Banner", "visible": true, "sortOrder": 2 }
+      ]
+    },
+    {
+      "id": "projects",
+      "label": { "ar": "منتجاتنا", "en": "Products" },
+      "slug": "projects",
+      "visible": true,
+      "sections": [
+        { "id": "header", "label": "Page Header", "visible": true, "sortOrder": 0 },
+        { "id": "projectsGrid", "label": "Products Grid", "visible": true, "sortOrder": 1 }
+      ]
+    },
+    {
+      "id": "blog",
+      "label": { "ar": "المدونة", "en": "Blog" },
+      "slug": "blog",
+      "visible": true,
+      "sections": [
+        { "id": "header", "label": "Page Header", "visible": true, "sortOrder": 0 },
+        { "id": "articlesGrid", "label": "Articles Grid", "visible": true, "sortOrder": 1 }
+      ]
+    },
+    {
+      "id": "contact",
+      "label": { "ar": "تواصل معنا", "en": "Contact" },
+      "slug": "contact",
+      "visible": true,
+      "sections": [
+        { "id": "header", "label": "Page Header", "visible": true, "sortOrder": 0 },
+        { "id": "quickActions", "label": "Quick Action Cards", "visible": true, "sortOrder": 1 },
+        { "id": "contactForm", "label": "Contact Form & Info", "visible": true, "sortOrder": 2 }
+      ]
+    },
+    {
+      "id": "quote",
+      "label": { "ar": "اطلب الآن", "en": "Order Now" },
+      "slug": "quote",
+      "visible": true,
+      "sections": [
+        { "id": "header", "label": "Page Header", "visible": true, "sortOrder": 0 },
+        { "id": "trustIndicators", "label": "Trust Indicators", "visible": true, "sortOrder": 1 },
+        { "id": "quoteForm", "label": "Order Form", "visible": true, "sortOrder": 2 },
+        { "id": "trustStrip", "label": "Trust Strip", "visible": true, "sortOrder": 3 }
+      ]
+    }
+  ]
+}
